@@ -3,7 +3,7 @@ import {useEffect,useRef,useState} from 'react';
 import {createPortal} from 'react-dom';
 import './bienvenida.css';
 
-const fotos=['puerta.webp','galeria1.jpg','galeria2.jpg','galeria3.jpg','galeria4.jpg','galeria5.JPG','galeria6.jpg','galeria7.jpg','elegante-sport.webp','flores2.png'];
+const fotos=['puerta.webp','galeria1.jpg','galeria2.jpg','galeria3.jpg','galeria4.jpg','galeria5.JPG','galeria6.jpg','galeria7.jpg','pareja-cascos.jpg','pareja-puente.jpg','elegante-sport.webp','flores2.png'];
 export default function Bienvenida(){
  const audio=useRef(null), dialogo=useRef(null);
  const [progreso,setProgreso]=useState(0),[error,setError]=useState(false),[intento,setIntento]=useState(0),[entrado,setEntrado]=useState(false),[sonando,setSonando]=useState(false),[volumen,setVolumen]=useState(.5),[cabecera,setCabecera]=useState(null),[mensaje,setMensaje]=useState('');
