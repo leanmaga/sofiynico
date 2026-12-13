@@ -100,7 +100,7 @@ function Pliegue({reverso}) {
       dorso.style.clipPath = poligono(vuelta);
       const sentido = reverso ? 270 + angulo*180/Math.PI : 90 + angulo*180/Math.PI;
       const borde = linea - Math.min(0,nx*w);
-      dorso.style.background = 'linear-gradient('+sentido+'deg,#e8dfcd '+(borde-70)+'px,#fff9eb '+(borde-22)+'px,#dacdb4 '+(borde-3)+'px,#bbae95 '+borde+'px)';
+      dorso.style.background = 'linear-gradient('+sentido+'deg,#ffffff '+(borde-70)+'px,#ffffff '+(borde-22)+'px,#80002033 '+(borde-3)+'px,#800020 '+borde+'px)';
       if(t<1) frame=requestAnimationFrame(dibujar);
     }
     dibujar(inicio);
